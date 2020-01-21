@@ -33,6 +33,6 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[3.2 ProgramType Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/3.2-ProgramType-Schema)**
 
-**3.3 HVAC System Schemas**
+**[3.3 HVAC System Schemas](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/3.3-HVAC-System-Schemas)**
 
 **3.4 SimulationParameter Schema**
