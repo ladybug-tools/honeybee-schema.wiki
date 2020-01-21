@@ -28,6 +28,6 @@ ConstructionSet Schema
 
 ProgramType Schema
 
-HVACSystem Schemas
+HVAC System Schemas
 
 SimulationParameter Schema
