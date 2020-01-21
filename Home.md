@@ -24,7 +24,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[2.6 Shade Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.6-Shade-Schema)**
 
-**2.7 BoundaryCondition Schemas**
+**[2.7 BoundaryCondition Schemas](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.7-BoundaryCondition-Schemas)**
 
 
 # 3. Honeybee Energy Extension
