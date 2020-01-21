@@ -14,7 +14,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[2.1 Face3D Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.1-Face3D-Schema)**
 
-**2.2 Room Schema**
+**[2.2 Room Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.2-Room-Schema)**
 
 **2.3 Face Schema**
 
