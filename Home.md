@@ -20,9 +20,9 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[2.4 Aperture Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.4-Aperture-Schema)**
 
-**2.5 Door Schema**
+**[2.5 Door Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.5-Door-Schema)**
 
-**2.6 Shade Schema**
+**[2.6 Shade Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.6-Shade-Schema)**
 
 **2.7 BoundaryCondition Schemas**
 
