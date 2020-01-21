@@ -18,7 +18,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[2.3 Face Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.3-Face-Schema)**
 
-**2.4 Aperture Schema**
+**[2.4 Aperture Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/2.4-Aperture-Schema)**
 
 **2.5 Door Schema**
 
