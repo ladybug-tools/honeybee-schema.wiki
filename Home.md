@@ -8,6 +8,8 @@ Model Schema
 
 Extending the Model Schema
 
+Face3D Schema
+
 Room Schema
 
 Face Schema
@@ -17,8 +19,6 @@ Aperture Schema
 Door Schema
 
 Shade Schema
-
-Face3D Schema
 
 BoundaryCondition Schemas
 
