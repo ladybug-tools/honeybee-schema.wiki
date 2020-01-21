@@ -1,8 +1,8 @@
 The Honeybee Model schema is a detailed means of describing building geometry in 3D space. It is designed to be extensible such that properties for various simulation engines can be assigned to this geometry. Schemas have been developed to extend the core Honeybee Model for [EnergyPlus](https://energyplus.net/)/[OpenStudio](https://www.openstudio.net/) as well as [Radiance](https://radiance-online.org/). This section will focus on only describing the core Model schema in the absence of any extensions.
 
-### The 5 geometry objects
+### 5 geometry objects
 
-Honeybee Models are composed of 5 geometry objects all of which are composed of planar geometry. In order of most coarse/abstract to most fine/detailed, these objects are
+Honeybee Models are composed of 5 geometry objects all of which represent planar geometry. In order of most coarse/abstract to most fine/detailed, these objects are
 * Room
 * Face
 * Aperture
