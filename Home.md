@@ -1,4 +1,4 @@
-# Honeybee-schema Wiki Home
+# Honeybee-schema Documentation
 
 Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model schema and its extensions. This wiki is intended to provide a introductory understanding of the schema, how it is structured, and how it is intended to be extended. For detailed documentation of the schema the [OpenAPI documentation for the honeybee schema should be consulted](https://ladybug-tools-in2.github.io/honeybee-schema/index.html). The following topics are covered in this wiki.
 
