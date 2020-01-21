@@ -10,7 +10,9 @@ Honeybee Models are composed of 5 geometry objects all of which represent planar
 * Shade
 
 Some of these objects can be assigned to others in parent/child object relationships as follows:
-[![Honeybee Parent-Child Object Relationship](https://user-images.githubusercontent.com/5567574/72765879-9e109a00-3bbc-11ea-91ab-c3eb974182c0.png)](https://user-images.githubusercontent.com/5567574/72765879-9e109a00-3bbc-11ea-91ab-c3eb974182c0.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/5567574/72765879-9e109a00-3bbc-11ea-91ab-c3eb974182c0.png">
+</p>
 
 The coarsest object in the Honeybee Model schema is the `Room`, which represents a single closed volume and maps to a zone within energy simulation workflows. `Rooms` are composed of planar `Faces`, representing walls, roofs, and floors. `Faces` can be assigned `Apertures`, which typically represent windows but can also represent light tubes, daylight domes or any opening that admits light into a building. `Faces` can also be assigned `Doors`, which can be opaque or transparent. Lastly, `Shades` can be assigned to any of 3 objects: `Rooms`, `Faces`, `Apertures`. When they are assigned to `Apertures`, `Shades` can represent window sills, mullions, light shelves, louvers, etc.  When they are assigned to `Faces`, they can represent balconies and overhangs. When assigned to `Rooms`, they can represent furniture, interior partitions, etc.
 
