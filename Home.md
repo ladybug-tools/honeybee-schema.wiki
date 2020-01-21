@@ -8,23 +8,23 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[1.2 Extending the Model Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/1.2-Extending-the-Model-Schema)**
 
-**1.3 Names Within Models**
+**[1.3 Names Within Models](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/1.3-Names-Within-Models)**
 
 # 2. Geometry Objects
 
-**1.3 Face3D Schema**
+**2.1 Face3D Schema**
 
-**1.4 Room Schema**
+**2.2 Room Schema**
 
-**1.5 Face Schema**
+**2.3 Face Schema**
 
-**1.6 Aperture Schema**
+**2.4 Aperture Schema**
 
-**1.7 Door Schema**
+**2.5 Door Schema**
 
-**1.8 Shade Schema**
+**2.6 Shade Schema**
 
-**1.9 BoundaryCondition Schemas**
+**2.7 BoundaryCondition Schemas**
 
 
 # 3. Honeybee Energy Extension
