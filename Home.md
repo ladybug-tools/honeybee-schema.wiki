@@ -4,7 +4,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 ## Honeybee Model
 
-Model Schema
+[Model Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/Model-Schema)
 
 Extending the Model Schema
 
