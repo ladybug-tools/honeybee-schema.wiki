@@ -8,7 +8,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 **[1.2 Extending the Model Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/1.2-Extending-the-Model-Schema)**
 
-**Names Within Models]**
+**1.3 Names Within Models**
 
 # 2. Geometry Objects
 
