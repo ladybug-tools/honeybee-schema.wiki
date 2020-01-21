@@ -7,8 +7,8 @@ Honeybee Models are composed of 5 geometry objects all of which are composed of 
 * Door
 * Shade
 
-These more detailed of these objects can be assigned to to the more abstract ones according to a set of rules as follows:
+Some of these objects can be assigned to others in parent/child object relationships as follows:
 ![Honeybee Parent-Child Object Relationship](https://user-images.githubusercontent.com/5567574/72765879-9e109a00-3bbc-11ea-91ab-c3eb974182c0.png)
 
-Note that the coarsest object in the Honeybee Model schema is the `Room`, which represents a single closed volume and maps to a Zone within energy simulation workflows. `Rooms` are composed of planar `Faces`, representing walls, roofs, and floors. `Faces` can be assigned `Apertures`, which typically represent windows but can also represent light tubes, daylight domes or any opening that admits light into a building. `Faces` can also be assigned `Doors`. Lastly, `Shades` can be assigned to any of 3 objects. When they are assigned to `Apertures`, `Shades` can represent window sills, mullions, light shelves, louvers, etc.  When they are assigned to `Faces`, they can represent balconies and overhangs. When assigned to `Rooms`, they can represent furniture, interior partitions, etc.
+Note that the coarsest object in the Honeybee Model schema is the `Room`, which represents a single closed volume and maps to a zone within energy simulation workflows. `Rooms` are composed of planar `Faces`, representing walls, roofs, and floors. `Faces` can be assigned `Apertures`, which typically represent windows but can also represent light tubes, daylight domes or any opening that admits light into a building. `Faces` can also be assigned `Doors`, which can be opaque or transparent. Lastly, `Shades` can be assigned to any of 3 objects: `Rooms`, `Faces`, `Apertures`. When they are assigned to `Apertures`, `Shades` can represent window sills, mullions, light shelves, louvers, etc.  When they are assigned to `Faces`, they can represent balconies and overhangs. When assigned to `Rooms`, they can represent furniture, interior partitions, etc.
 
