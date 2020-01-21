@@ -18,6 +18,6 @@ All 5 of these objects can be added to a Honeybee `Model` object each under a re
 The use of the term "orphaned" denotes objects that lack a parent object. For example, an `Face` under the `orphaned_faces` key lacks a parent `Room`.  All 5 of these keys are optional but note that you cannot have a simulate-able energy model without `rooms` (Radiance models are not governed by this restriction).  Also note that the only keys that are relevant for energy modeling are `rooms` and `orphaned_shades`.
 
 While some models that do not require the parent/child hierarchy can be set up fairly flat, there are a number of advantages to making use of the hierarchy like so:
-![Hierarchical Honeybee Model](https://user-images.githubusercontent.com/5567574/72766941-13ca3500-3bc0-11ea-853b-cd76233bab0e.png)
+[![Hierarchical Honeybee Model](https://user-images.githubusercontent.com/5567574/72768158-6b6a9f80-3bc4-11ea-8e4a-656b52b317f0.png)](https://user-images.githubusercontent.com/5567574/72768158-6b6a9f80-3bc4-11ea-8e4a-656b52b317f0.png)
 And adding `Shades` closest to the objects they are shading like so:
 ![Hierarchical Honeybee Model with Shades](https://user-images.githubusercontent.com/5567574/72766957-25134180-3bc0-11ea-9080-3941e0dce0bd.png)
