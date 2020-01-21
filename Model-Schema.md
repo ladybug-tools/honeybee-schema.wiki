@@ -19,5 +19,10 @@ The use of the term "orphaned" denotes objects that lack a parent object. For ex
 
 While some models that do not require the parent/child hierarchy can be set up fairly flat, there are a number of advantages to making use of the hierarchy like so:
 [![Hierarchical Honeybee Model](https://user-images.githubusercontent.com/5567574/72768158-6b6a9f80-3bc4-11ea-8e4a-656b52b317f0.png)](https://user-images.githubusercontent.com/5567574/72768158-6b6a9f80-3bc4-11ea-8e4a-656b52b317f0.png)
-And adding `Shades` closest to the objects they are shading like so:
+And assigning `Shades` to the objects they are shading like so:
 [![Hierarchical Honeybee Model with Shades](https://user-images.githubusercontent.com/5567574/72768219-9fde5b80-3bc4-11ea-8c60-1037cd8e392b.png)](https://user-images.githubusercontent.com/5567574/72768219-9fde5b80-3bc4-11ea-8c60-1037cd8e392b.png)
+
+###Some advantages of the hierarchical nested schema are that:
+* Adding/removing `Rooms` or `Faces` from the schema is much easier in that you can simply delete or add a `Room` and all objects nested underneath it are also deleted/added.
+* For large models, it's often advantageous to visualize only a portion of the model and this if much faster/easier when objects are nested. For example, if you only want to load a single story of a building, you just get the list of `Room` names in that story and load all of the geometry objects that are nested under each of the `Rooms` (no need to lookup `Faces`, `Apertures` or other objects in a different part of the schema or interact with the geometry you don’t care about).
+* Many of the Honeybee extensions that add properties for simulation engines make use of the fact that some objects are assigned to a parent in order to add capabilities to those objects.  For example, `Shades` assigned to `Apertures` in Radiance simulations can be used to develop shade controls on an aperture-by-aperture basis.
