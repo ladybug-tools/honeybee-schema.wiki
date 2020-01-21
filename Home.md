@@ -29,7 +29,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 
 # 3. Honeybee Energy Extension
 
-**3.1 ConstructionSet Schema**
+**[3.1 ConstructionSet Schema](https://github.com/ladybug-tools-in2/honeybee-schema/wiki/3.1-ConstructionSet-Schema)**
 
 **3.2 ProgramType Schema**
 
