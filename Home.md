@@ -36,3 +36,8 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 **[3.3 HVAC System Schemas](https://github.com/ladybug-tools/honeybee-schema/wiki/3.3-HVAC-System-Schemas)**
 
 **[3.4 SimulationParameter Schema](https://github.com/ladybug-tools/honeybee-schema/wiki/3.4-SimulationParameter-Schema)**
+
+
+# 4. Honeybee Radiance Extension
+
+**[4.1 ModifierSet Schema](https://github.com/ladybug-tools/honeybee-schema/wiki/4.1-ModifierSet-Schema)**
