@@ -41,3 +41,7 @@ Welcome to the honeybee-schema Wiki, with an overview on the Honeybee Model sche
 # 4. Honeybee Radiance Extension
 
 **[4.1 ModifierSet Schema](https://github.com/ladybug-tools/honeybee-schema/wiki/4.1-ModifierSet-Schema)**
+
+# 5. References
+
+**[5.1 Compatibility Matrix](https://github.com/ladybug-tools/honeybee-schema/wiki/5.1-Compatibility-Matrix)**
